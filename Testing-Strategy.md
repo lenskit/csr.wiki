@@ -1,6 +1,8 @@
 ## Versions and Test Matrix
 
-We follow [NEP 29] for our minimum supported Python and NumPy versions. That means our test matrix includes:
+[nep29]: https://numpy.org/neps/nep-0029-deprecation_policy.html
+
+We follow [NEP 29][nep29] for our minimum supported Python and NumPy versions. That means our test matrix includes:
 
 - 3 OSes: Linux, Mac, and Windows
 - All Python versions required under NEP 29 (3.8, 3.9, and 3.10 as of Jan 25, 2022)
